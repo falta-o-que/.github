@@ -7,7 +7,7 @@ Boas-vindas à organização do **FaltaOquê?**
 O projeto foi desenvolvido por cinco integrantes no curso Técnico em Desenvolvimento de Sistemas da Escola SENAI Suíço-Brasileira "Paulo Ernesto Tolle", em São Paulo, 2026.
 <br>
 
-## Objetivo
+## :boom: Objetivo
 ### Com o desenvolvimento do FaltaOquê? buscamos atingir os seguintes objetivos:
 - Facilitar o gerenciamento dos produtos comprados por meio do controle de quantidade e data de validade;
 - Possibilitar que múltiplos usuários tenham acesso à mesma despensa;
@@ -15,7 +15,7 @@ O projeto foi desenvolvido por cinco integrantes no curso Técnico em Desenvolvi
 - Tornar as idas ao mercado mais eficientes, com sugestões de mercado mais próximo, de marcas mais compradas ou de melhor custo-benefício;
 - Gerar gráficos e relatórios de gastos e de variação de preços para análise.
 
-### Destaques do aplicativo
+### :sparkles: Destaques do aplicativo
 
 | Destaque | Como funciona |
 | --- | --- |
@@ -35,12 +35,12 @@ O projeto foi desenvolvido por cinco integrantes no curso Técnico em Desenvolvi
 | [faltaOque.landing](https://github.com/falta-o-que/faltaOque.landing) | Landing page de apresentação do projeto | 
 <br>
  
-## Links úteis
+## :love_letter: Links úteis
 - **Landing page:** <https://faltaoque.vercel.app/>
 - **Baixar o app (Android):** o APK fica na página de *releases* do repositório [faltaoque.Mobile](https://github.com/falta-o-que/faltaoque.Mobile/releases).
 <br>
 
-## Tecnologias utilizadas
+## :nail_care: Tecnologias utilizadas
 
 ### **Front-end**  
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo-1C2024?style=flat-square&logo=expo&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React Navigation](https://img.shields.io/badge/React_Navigation-6B52AE?style=flat-square) 
@@ -66,7 +66,7 @@ O projeto foi desenvolvido por cinco integrantes no curso Técnico em Desenvolvi
 
 <br>
 
-## Práticas de Git e GitHub
+## :octopus: Práticas de Git e GitHub
  
 ### Fluxo de trabalho
  
